@@ -33,9 +33,5 @@
 		"lint:php": "composer lint",
 		"lint:pkg-json": "wp-scripts lint-pkg-json",
 		"format": "wp-scripts format"
-	},
-	"overrides": {
-		"markdownlint-cli": "^0.50.1",
-		"qs": "^6.17.2"
 	}
 }
